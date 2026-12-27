@@ -1,1 +1,17 @@
-
+import java.util.*;
+class Abc
+{ public static void main (String[]args)
+{ Scanner sc=new Scanner(System.in);
+  System.out.println("Enter a number to check whether it is palindrome or not ");
+  int a=sc.nextInt();
+  int b,d,rev=0;
+  b=a;
+  while(b!=0)
+  { d=b%10;
+    rev=rev*10+d;
+    b=b/10;}
+    if (rev==a)
+    System.out.println("Entered number is palindrome.");
+    else
+    System.out.println("Entered number is not palindrome.");
+}}
